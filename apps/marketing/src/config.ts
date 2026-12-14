@@ -1,14 +1,13 @@
-export const brand = {
+export const SITE_CONFIG = {
   name: "VELOURA",
-  tagline: "The creator platform built for independent creators.",
-  creatorShare: 80, // % of earnings the creator keeps (placeholder; set your real split)
-  appUrl: "https://app.example.com", // placeholder until you deploy the app
-  contactEmail: "hello@example.com",
+  tagline: "Independent Creator Publishing & White-Label SaaS",
+  platformUrl: "http://localhost:3001", // Will point to your tenant app domain in production
+  supportEmail: "compliance@veloura.example",
+  legalEntity: "Veloura Media Holdings Ltd. [PLACEHOLDER ENTITY]",
+  custodianAddress: "123 Editorial Way, Suite 400 [PLACEHOLDER]",
+  economics: {
+    creatorSharePercent: 85,
+    competitorSharePercent: 80,
+    payoutHoldDays: 7,
+  },
 };
-
-export const showcase = [
-  { name: "Elena M.", niche: "Fitness & Wellness", subs: "12.4K" },
-  { name: "Kofi A.", niche: "Music & Production", subs: "8.9K" },
-  { name: "Sofia R.", niche: "Art & Illustration", subs: "15.1K" },
-  { name: "Jonas L.", niche: "Cooking & Lifestyle", subs: "6.2K" },
-];
